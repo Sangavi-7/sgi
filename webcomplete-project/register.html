@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Donor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><h1>Register Donor</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register Donor</a>
+    <a href="request.html">Request Blood</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <div class="form-box">
+        <form onsubmit="registerDonor(event)">
+            <input id="donorName" type="text" placeholder="Full Name" required>
+            <input id="donorAge" type="number" placeholder="Age" required>
+
+            <select id="donorBG" required>
+                <option>Blood Group</option>
+                <option>A+</option><option>B+</option><option>O+</option><option>AB+</option>
+                <option>A-</option><option>B-</option><option>O-</option><option>AB-</option>
+            </select>
+
+            <input id="donorPhone" type="tel" placeholder="Phone Number">
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</section>
+
+<footer>© 2026 Blood Bank System</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

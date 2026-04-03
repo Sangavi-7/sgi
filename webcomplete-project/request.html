@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Request</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><h1>Blood Request Form</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register Donor</a>
+    <a href="request.html">Request Blood</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <div class="form-box">
+        <form onsubmit="requestBlood(event)">
+            <input id="hospitalName" type="text" placeholder="Hospital Name" required>
+
+            <select id="reqBG">
+                <option>Blood Group Needed</option>
+                <option>A+</option><option>B+</option><option>O+</option><option>AB+</option>
+                <option>A-</option><option>B-</option><option>O-</option><option>AB-</option>
+            </select>
+
+            <input id="units" type="number" placeholder="Units Required" required>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </div>
+</section>
+
+<footer>© 2026 Blood Bank System</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
